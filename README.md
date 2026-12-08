@@ -3,7 +3,7 @@
 Reusable prompt templates and a Colab notebook for Module 02: Prompt Engineering & AI Productivity (Codomax Digital Solutions).
 
 ## Contents
-- `Module_02_Prompt_Engineering.ipynb`: experiments with google/flan-t5-small
+- `Module_2_Prompt_Engineering.ipynb`: experiments with google/flan-t5-small
 - `prompts/templates.md`: reusable templates for summarization, classification, extraction, email, resume and coding help
 
 ## What the notebook covers
