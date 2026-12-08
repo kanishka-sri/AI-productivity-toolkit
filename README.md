@@ -1,4 +1,4 @@
-# AI-productivity-toolkit# AI Productivity Toolkit
+# AI-productivity-toolkit
 
 Reusable prompt templates and a Colab notebook for Module 02: Prompt Engineering & AI Productivity (Codomax Digital Solutions).
 
